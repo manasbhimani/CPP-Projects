@@ -1,6 +1,8 @@
-# C++ Calculator
+# 🧮 Basic Calculator (C++)
 
-A console based calculator application using C++.
+A simple Calculator project developed while learning Object-Oriented Programming and File Handling in C++.
+
+---
 
 ## Features
 
@@ -8,13 +10,62 @@ A console based calculator application using C++.
 - Subtraction
 - Multiplication
 - Division
-- Calculation History
-- Permanent File Storage
+- Runtime Error Handling
+- History Storage
+- Clear History
+- Multi-file Architecture
 
+---
 
 ## Concepts Used
 
-- Object Oriented Programming
+- Classes & Objects
 - Header Files
+- Constructors
 - File Handling
 - Exception Handling
+- Vectors
+- Multi-file Compilation
+
+---
+
+## Project Structure
+
+```
+Version 2/
+
+├── main.cpp
+├── Calculator.h
+├── Calculator.cpp
+├── history.txt
+└── README.md
+```
+
+---
+
+## Compile
+
+```bash
+g++ main.cpp Calculator.cpp -o calculator
+```
+
+Run
+
+```bash
+./calculator
+```
+
+---
+
+## Future Improvements
+
+- Scientific Calculator
+- GUI Version
+- Expression Evaluation
+- Memory Operations
+
+---
+
+## Author
+
+Manas

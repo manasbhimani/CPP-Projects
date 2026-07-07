@@ -3,7 +3,7 @@
 
 using namespace std;
 
-// to compile and run this version 2 clac write in terminate
+// to compile and run this version 2 claculator write in terminate
 // cd "version 2"
 // g++ main.cpp Calculator.cpp -o calculator
 // ./calculator

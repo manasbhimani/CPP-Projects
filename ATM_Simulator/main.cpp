@@ -2,6 +2,10 @@
 #include "ATM.h"
 using namespace std;
 
+// to compile and run this ATM Simulator write in terminate
+// cd ATM_Simulator
+// g++ main.cpp ATM.cpp Account.cpp -o atm.exe
+// ./atm.exe
 int main()
 {
     cout << "\n\n";
